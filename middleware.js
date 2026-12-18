@@ -48,7 +48,7 @@ function doorsturen(url, pad, cookie) {
 export default async function middleware(request) {
   const wachtwoord = process.env.SITE_PASSWORD;
   const url = new URL(request.url);
-  const en = url.pathname === '/en' || url.pathname.startsWith('/en/');
+  const en = !(url.pathname === '/nl' || url.pathname.startsWith('/nl/'));
   if (!wachtwoord) return scherm(503, en ? 'The password has not been set yet.' : 'Het wachtwoord is nog niet ingesteld.', false, en);
 
   const kenmerken = 'Path=/; HttpOnly; Secure; SameSite=Lax';
@@ -62,8 +62,10 @@ export default async function middleware(request) {
     return scherm(401, en ? 'That password is not correct.' : 'Dat wachtwoord klopt niet.', true, en);
   }
 
-  // /en zonder slash zou de relatieve links breken
-  if (url.pathname === '/en') return Response.redirect(url.origin + '/en/index.html', 307);
+  // Engels is de hoofdversie; oude /en/-links gaan naar dezelfde pagina in de hoofdmap
+  if (url.pathname === '/en' || url.pathname.startsWith('/en/')) return Response.redirect(url.origin + '/' + url.pathname.slice(4).replace(/^\/+/, ''), 307);
+  // /nl zonder slash zou de relatieve links breken
+  if (url.pathname === '/nl') return Response.redirect(url.origin + '/nl/index.html', 307);
 
   const match = (request.headers.get('cookie') || '').match(new RegExp(`(?:^|;\\s*)${COOKIE}=([^;]+)`));
   if (match && gelijk(match[1], juist)) return new Response(null, { headers: { 'x-middleware-next': '1' } });
