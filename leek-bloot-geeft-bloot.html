@@ -14,13 +14,21 @@
 /* vier menu-items: op mobiel krijgt het menu een eigen regel onder de naam */
 @media (max-width:700px){header > div{grid-template-columns:1fr !important;justify-items:center} header > div > div:first-child{position:absolute;left:16px;top:10px} header nav{justify-content:center !important;gap:22px !important}}
 </style>
+<style>
+/* taalkeuze NL | EN */
+.lang{white-space:nowrap;font-size:11px;letter-spacing:.06em;color:#6f7472}
+.lang a{color:#9a9e9c;text-decoration:none;display:inline-block;padding:4px 2px}
+.lang a[aria-current],.lang a:hover{color:#ecece8}
+.lang-na{margin-left:20px}
+@media (max-width:700px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
+</style>
 </head>
 <body>
 <div style="position: relative; background: #111313; color: #ecece8; font-family: 'Schibsted Grotesk', system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
 
   <header style="position: sticky; top: 0; z-index: 20; background: rgba(17,19,19,0.92); border-bottom: 1px solid #2a2e2e">
     <div style="max-width: 1320px; margin: 0 auto; padding: 14px 24px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
-      <div><a href="index.html" style="color: #9a9e9c; text-decoration: none">← Alle films</a></div>
+      <div><a href="index.html" style="color: #9a9e9c; text-decoration: none">← Alle films</a><span class="lang lang-na"><a href="leek-bloot-geeft-bloot.html" lang="nl" hreflang="nl" aria-label="Nederlands" aria-current="true">NL</a> | <a href="en/leek-bloot-geeft-bloot.html" lang="en" hreflang="en" aria-label="English">EN</a></span></div>
       <a href="index.html" style="display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: #ecece8">
         <span style="font-family: 'Cormorant Garamond', serif; font-size: 19px; letter-spacing: 0.22em">MEIKE SCHAAPVELD</span>
         <span style="width: 24px; height: 1px; background: #8f9bff"></span>
