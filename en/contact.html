@@ -35,9 +35,10 @@
 <style>
 .ct-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px 64px;align-items:center}
 .ct-top h1{font-size:clamp(52px,6.4vw,92px) !important}
-.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px}
+.ct-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:96px}
+.ct-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 @media (max-width:900px){.ct-top{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.ct-grid{grid-template-columns:minmax(0,1fr);gap:44px}}
+@media (max-width:700px){.ct-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:56px}}
 </style>
 </head>
 <body>
@@ -77,30 +78,13 @@
       </figure>
     </section>
 
-    <section style="margin-top: 112px; border-top: 1px solid #3a3f3f; padding: 56px 0 0; display: flex; flex-direction: column; gap: 10px">
-      <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">What can you write about?</h2>
-      <div class="ct-grid">
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <img src="../img/meike-vertoning-klein.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Screenings</div>
-          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">A film at your festival, cinema, school or workplace.</div>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <img src="../img/still-gravure-apen.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Collaborations</div>
-          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">An idea for a documentary, or a project between science and film.</div>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <img src="../img/still-lezing.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Talks</div>
-          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">On emotions in humans and animals, and on telling science through film.</div>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <img src="../img/still-meike-portret.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Press</div>
-          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">Interviews, photos and stills.</div>
-        </div>
-      </div>
+    <section class="ct-grid">
+      <img src="../img/meike-vertoning-klein.jpg" alt="Meike Schaapveld with a microphone after a screening" loading="lazy">
+      <img src="../img/still-twee-chimpansees.jpg" alt="Two chimpanzees looking into the camera" loading="lazy">
+      <img src="../img/still-gravure-apen.jpg" alt="Old engraving of an ape" loading="lazy">
+      <img src="../img/still-jonge-chimpansee.jpg" alt="Young chimpanzee" loading="lazy">
+      <img src="../img/still-meike-portret.jpg" alt="Portrait of Meike Schaapveld" loading="lazy">
+      <img src="../img/still-chimpansee-groep.jpg" alt="Chimpanzee among its group" loading="lazy">
     </section>
   </main>
 
