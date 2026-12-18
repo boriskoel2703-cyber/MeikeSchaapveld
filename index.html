@@ -60,6 +60,10 @@ footer.touched .touch-dot{opacity:1}
   nav{gap:24px}
 }
 </style>
+<style>
+.foot-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:color .2s,border-color .2s}
+.foot-link:hover,.foot-link:focus-visible{color:#ecece8;border-bottom-color:#8f9bff}
+</style>
 </head>
 <body>
 <div id="root">
@@ -103,7 +107,7 @@ footer.touched .touch-dot{opacity:1}
   <footer id="foot">
     <div class="touch-line" id="touchLine"></div>
     <div class="touch-dot" id="touchDot"></div>
-    <div class="inner"><span>© [JAAR] Meike Schaapveld</span><span style="display: flex; flex-wrap: wrap; gap: 12px 28px"><span style="white-space: nowrap"><a href="https://www.instagram.com/meikeschaapveld/" target="_blank" rel="noopener" aria-label="Meike Schaapveld op Instagram" style="color: #ecece8; text-decoration: none; border-bottom: 1px solid #8f9bff; padding-bottom: 2px">Instagram</a></span><span style="white-space: nowrap"><a href="https://www.linkedin.com/in/meike-schaapveld-602195206/" target="_blank" rel="noopener" aria-label="Meike Schaapveld op LinkedIn" style="color: #ecece8; text-decoration: none; border-bottom: 1px solid #8f9bff; padding-bottom: 2px">LinkedIn</a></span></span></div>
+    <div class="inner"><span>© [JAAR] Meike Schaapveld</span><span style="display: flex; flex-wrap: wrap; gap: 12px 28px"><span style="white-space: nowrap"><a class="foot-link" href="https://www.instagram.com/meikeschaapveld/" target="_blank" rel="noopener" aria-label="Meike Schaapveld op Instagram">Instagram</a></span><span style="white-space: nowrap"><a class="foot-link" href="https://www.linkedin.com/in/meike-schaapveld-602195206/" target="_blank" rel="noopener" aria-label="Meike Schaapveld op LinkedIn">LinkedIn</a></span></span></div>
   </footer>
 </div>
 
