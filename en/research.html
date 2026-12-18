@@ -26,6 +26,7 @@
 .study{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px 80px;align-items:start;padding:48px 0;border-bottom:1px solid #2a2e2e}
 .study:last-child{border-bottom:0;padding-bottom:0}
 .plate{aspect-ratio:4/3;box-sizing:border-box;border:1px solid #2a2e2e;background-color:#1b1f1f;background-image:linear-gradient(#242929 1px,transparent 1px),linear-gradient(90deg,#242929 1px,transparent 1px);background-size:32px 32px;display:flex;align-items:flex-end;padding:14px;font-size:12px;color:#9a9e9c}
+@media (max-width:700px){div[style*="min-width: 600px"]{min-width:0 !important} div[style*="80px repeat(2"]{grid-template-columns:64px minmax(0,1fr) !important;row-gap:4px !important} div[style*="80px repeat(2"] > div:last-child{grid-column:2}}
 .pub{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:8px 24px;padding:22px 0;border-bottom:1px solid #2a2e2e;align-items:baseline}
 .pub-link{color:#8f9bff;text-decoration:none;white-space:nowrap}
 .tofilm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px 80px;align-items:center;text-decoration:none;color:#ecece8}
@@ -64,7 +65,7 @@
     <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(17,19,19,0) 40%, rgba(17,19,19,0.55) 72%, #111313 100%), linear-gradient(90deg, #0b0c0c 38%, rgba(11,12,12,0.6) 46%, rgba(11,12,12,0) 60%)"></div>
     <div style="position: absolute; right: 24px; bottom: 24px; z-index: 1; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #c9ccc9">Still from Aap tot Aap</div>
     <div style="position: relative; z-index: 1; max-width: 1320px; width: 100%; margin: 0 auto; padding: 0 24px 56px; display: flex; flex-direction: column; gap: 16px">
-      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.24em; color: #9a9e9c">RESEARCH · PUBLICATIONS</div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.24em; color: #9a9e9c">RESEARCH · TALKS</div>
       <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(52px, 8vw, 116px); line-height: 0.95">Research</h1>
       <div style="width: 80px; height: 2px; background: #8f9bff"></div>
       <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #c9ccc9">the research alongside the films</div>
@@ -78,60 +79,37 @@
     <section style="margin-top: 96px">
       <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid #3a3f3f; padding-bottom: 16px">
         <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Research projects</h2>
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">2 internships</span>
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">ongoing</span>
       </div>
       <article class="study">
-        <figure style="margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-          <div class="plate" style="font-family: 'IBM Plex Mono', monospace">[PHOTO OR IMAGE FROM THE RESEARCH]</div>
-          <figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c"><span style="color: #8f9bff">FIG. 01</span> · [CAPTION]</figcaption>
-        </figure>
         <div style="min-width: 0; display: flex; flex-direction: column; gap: 18px">
-          <div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em"><span style="color: #8f9bff">INTERNSHIP</span><span style="color: #9a9e9c">[YEAR]</span></div>
-          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 36px; line-height: 1.1">Leiden University</h3>
-          <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; line-height: 1.3; color: #c9ccc9">[The research question in one sentence.]</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">[Short paragraph: what was studied, how, and what Meike did.]</p>
-          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; border-top: 1px solid #2a2e2e; padding-top: 16px">
-            <div><span style="color: #9a9e9c">ROLE</span><br>[ROLE]</div>
-            <div><span style="color: #9a9e9c">SUPERVISION</span><br>[NAME]</div>
-            <div><span style="color: #9a9e9c">PERIOD</span><br>[MONTH – MONTH]</div>
-            <div><span style="color: #9a9e9c">STATUS</span><br>[COMPLETED / ONGOING]</div>
-          </div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #8f9bff">MASTER’S RESEARCH</div>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 36px; line-height: 1.1">Leiden University, CoPAN lab</h3>
+          <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 26px; line-height: 1.3; color: #c9ccc9">Which faces and emotions do gibbons prefer to look at?</p>
         </div>
-      </article>
-      <article class="study">
-        <figure style="margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-          <div class="plate" style="font-family: 'IBM Plex Mono', monospace">[PHOTO OR IMAGE FROM THE RESEARCH]</div>
-          <figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c"><span style="color: #8f9bff">FIG. 02</span> · [CAPTION]</figcaption>
-        </figure>
-        <div style="min-width: 0; display: flex; flex-direction: column; gap: 18px">
-          <div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em"><span style="color: #8f9bff">INTERNSHIP</span><span style="color: #9a9e9c">[YEAR]</span></div>
-          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 36px; line-height: 1.1">Max Planck [INSTITUTE]</h3>
-          <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; line-height: 1.3; color: #c9ccc9">[The research question in one sentence.]</p>
-          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">[Short paragraph: what was studied, how, and what Meike did.]</p>
+        <div style="min-width: 0; display: flex; flex-direction: column; gap: 18px; padding-top: 34px">
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">Meike is training the white-handed gibbons at Ouwehands Zoo to use a touchscreen. The animals had never seen a screen before. Their choices help her study which emotions catch their attention.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">The lab has done similar studies with chimpanzees, bonobos and orangutans. Together they show more clearly what humans share with other primates.</p>
           <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; border-top: 1px solid #2a2e2e; padding-top: 16px">
-            <div><span style="color: #9a9e9c">ROLE</span><br>[ROLE]</div>
-            <div><span style="color: #9a9e9c">SUPERVISION</span><br>[NAME]</div>
-            <div><span style="color: #9a9e9c">PERIOD</span><br>[MONTH – MONTH]</div>
-            <div><span style="color: #9a9e9c">STATUS</span><br>[COMPLETED / ONGOING]</div>
+            <div><span style="color: #9a9e9c">ROLE</span><br>Research intern</div>
+            <div><span style="color: #9a9e9c">SUPERVISION</span><br>prof. dr. Mariska Kret</div>
+            <div><span style="color: #9a9e9c">PERIOD</span><br>February 2026 – present</div>
+            <div><span style="color: #9a9e9c">LOCATION</span><br>Ouwehands Zoo</div>
           </div>
+          <a href="https://www.mariskakret.com/news/copan-intern-qa/" target="_blank" rel="noopener" style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f9bff; text-decoration: none">Read the interview about her research →</a>
         </div>
       </article>
     </section>
 
-    <!-- PUBLICATIES: deze section weglaten tot er een eerste publicatie is. Per publicatie één .pub-blok, nieuwste bovenaan. -->
-    <section style="margin-top: 112px">
+    <section style="margin-top: 112px; display: flex; flex-direction: column; gap: 10px">
       <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid #3a3f3f; padding-bottom: 16px">
-        <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Publications</h2>
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">newest first</span>
+        <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Talks and events</h2>
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">2025 – 2026</span>
       </div>
-      <div class="pub">
-        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8f9bff">[YEAR]</span>
-        <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.2">[Title of the publication]</div>
-          <div style="font-size: 15px; line-height: 1.5; color: #9a9e9c">[Author], <span style="color: #ecece8">Schaapveld, M.</span>, [Author] · <i>[Journal, volume, pages]</i></div>
-        </div>
-        <a class="pub-link" href="#" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px">[DOI / PDF] →</a>
-      </div>
+      <div style="overflow-x: auto"><div style="min-width: 600px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+        <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2026</div><div>De Dierendialoog, Wageningen</div><div style="color: #ecece8">Screening and talk with Mariska Kret</div></div>
+        <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2025</div><div>ZOOlogy Conference, ARTIS Amsterdam</div><div style="color: #ecece8">Session on science documentaries</div></div>
+      </div></div>
     </section>
 
     <section style="margin-top: 112px; display: flex; flex-direction: column; gap: 28px">
