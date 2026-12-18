@@ -22,7 +22,7 @@
 </style>
 <style>
 /* vier menu-items: op mobiel krijgt het menu een eigen regel onder de naam */
-@media (max-width:700px){header > div{grid-template-columns:1fr !important;justify-items:center} header > div > div:first-child{position:absolute;left:16px;top:10px} header nav{justify-content:center !important;gap:22px !important}}
+@media (max-width:960px){header > div{grid-template-columns:1fr !important;justify-items:center} header > div > div:first-child{position:absolute;left:16px;top:10px} header nav{justify-content:center !important;gap:14px !important;font-size:12px}}
 .study{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px 80px;align-items:start;padding:48px 0;border-bottom:1px solid #2a2e2e}
 .study:last-child{border-bottom:0;padding-bottom:0}
 .plate{aspect-ratio:4/3;box-sizing:border-box;border:1px solid #2a2e2e;background-color:#1b1f1f;background-image:linear-gradient(#242929 1px,transparent 1px),linear-gradient(90deg,#242929 1px,transparent 1px);background-size:32px 32px;display:flex;align-items:flex-end;padding:14px;font-size:12px;color:#9a9e9c}
@@ -38,7 +38,7 @@
 .lang a{color:#9a9e9c;text-decoration:none;display:inline-block;padding:4px 2px}
 .lang a[aria-current],.lang a:hover{color:#ecece8}
 .lang-na{margin-left:20px}
-@media (max-width:700px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
+@media (max-width:960px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
 </style>
 </head>
 <body>
@@ -56,6 +56,7 @@
         <a href="bio.html" style="color: #ecece8; text-decoration: none">BIO</a>
         <a href="research.html" aria-current="page" style="color: #8f9bff; text-decoration: none">RESEARCH</a>
         <a href="media.html" style="color: #ecece8; text-decoration: none">MEDIA</a>
+        <a href="contact.html" style="color: #ecece8; text-decoration: none">CONTACT</a>
       </nav>
     </div>
   </header>
