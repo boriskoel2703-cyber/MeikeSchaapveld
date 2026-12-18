@@ -10,6 +10,10 @@
 .foot-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:color .2s,border-color .2s}
 .foot-link:hover,.foot-link:focus-visible{color:#ecece8;border-bottom-color:#8f9bff}
 </style>
+<style>
+/* vier menu-items: op mobiel krijgt het menu een eigen regel onder de naam */
+@media (max-width:700px){header > div{grid-template-columns:1fr !important;justify-items:center} header > div > div:first-child{position:absolute;left:16px;top:10px} header nav{justify-content:center !important;gap:22px !important}}
+</style>
 </head>
 <body>
 <div style="position: relative; background: #111313; color: #ecece8; font-family: 'Schibsted Grotesk', system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
@@ -24,6 +28,7 @@
       <nav style="display: flex; justify-content: flex-end; gap: 24px; letter-spacing: 0.06em">
         <a href="index.html" style="color: #ecece8; text-decoration: none">FILMS</a>
         <a href="bio.html" style="color: #ecece8; text-decoration: none">BIO</a>
+        <a href="research.html" style="color: #ecece8; text-decoration: none">RESEARCH</a>
         <a href="media.html" style="color: #8f9bff; text-decoration: none">MEDIA</a>
       </nav>
     </div>
