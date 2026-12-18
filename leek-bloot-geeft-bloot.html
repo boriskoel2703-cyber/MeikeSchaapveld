@@ -22,6 +22,17 @@
 .lang-na{margin-left:20px}
 @media (max-width:700px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
 </style>
+<style>
+.film-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px 80px;align-items:start}
+.poster{margin:0;display:flex;flex-direction:column;gap:10px}
+.poster-vak{aspect-ratio:2/3;box-sizing:border-box;border:1px solid #2a2e2e;background-color:#1b1f1f;background-image:linear-gradient(#242929 1px,transparent 1px),linear-gradient(90deg,#242929 1px,transparent 1px);background-size:32px 32px;display:flex;align-items:flex-end;padding:14px;font-size:12px;color:#9a9e9c}
+.crew{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:0 40px}
+.crew div{border-bottom:1px solid #2a2e2e;padding:14px 0}
+.crew dt{font-size:12px;letter-spacing:.06em;color:#9a9e9c}
+.crew dd{margin:6px 0 0;font-size:14px;line-height:1.5}
+@media (max-width:700px){div[style*="min-width: 600px"]{min-width:0 !important} div[style*="80px repeat(2"]{grid-template-columns:64px minmax(0,1fr) !important;row-gap:4px !important} div[style*="80px repeat(2"] > div:last-child{grid-column:2}}
+@media (max-width:800px){.film-top{grid-template-columns:minmax(0,1fr)}.poster{max-width:320px}.crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}}
+</style>
 </head>
 <body>
 <div style="position: relative; background: #111313; color: #ecece8; font-family: 'Schibsted Grotesk', system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
@@ -59,16 +70,36 @@
 
   <div style="max-width: 1320px; margin: 0 auto; padding: 96px clamp(24px, 9%, 140px) 0">
 
-    <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px 80px; align-items: start">
+    <section class="film-top">
+      <!-- POSTER: vervang het vak door <img src="img/..." alt="Poster Leek Bloot Geeft Bloot" style="width: 100%; display: block"> -->
+      <figure class="poster">
+        <div class="poster-vak" style="font-family: 'IBM Plex Mono', monospace">[POSTER]</div>
+        <figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">Poster · Leek Bloot Geeft Bloot</figcaption>
+      </figure>
       <div style="min-width: 0; display: flex; flex-direction: column; gap: 22px">
         <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #9a9e9c">OVER DE FILM</div>
         <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.25">[Openingszin van de synopsis die de kern van de film vangt.]</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">[Eerste alinea over de film: onderwerp en aanpak.]</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">[Tweede alinea: hoe de film tot stand kwam.]</p>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; border-top: 1px solid #2a2e2e; padding-top: 16px; margin-top: 6px">
+          <div><span style="color: #9a9e9c">REGIE</span><br>Meike Schaapveld</div>
+          <div><span style="color: #9a9e9c">DUUR</span><br>[DUUR] min</div>
+          <div><span style="color: #9a9e9c">JAAR</span><br>2025</div>
+          <div><span style="color: #9a9e9c">PRODUCTIE</span><br>[NAAM]</div>
+        </div>
       </div>
-      <div style="min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-top: 34px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9">[Eerste alinea over de film: onderwerp en aanpak.]</p>
-        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9">[Tweede alinea: hoe de film tot stand kwam.]</p>
-        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; border-top: 1px solid #2a2e2e; padding-top: 16px; margin-top: 6px"><div><span style="color: #9a9e9c">REGIE</span><br>Meike Schaapveld</div><div><span style="color: #9a9e9c">CAMERA</span><br>[NAAM]</div><div><span style="color: #9a9e9c">MONTAGE</span><br>[NAAM]</div><div><span style="color: #9a9e9c">DUUR</span><br>[DUUR] min</div></div>
-      </div>
+    </section>
+
+    <section style="border-top: 1px solid #3a3f3f; margin-top: 96px; padding: 56px 0 0; display: flex; flex-direction: column; gap: 22px">
+      <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Crew</h2>
+      <dl class="crew" style="font-family: 'IBM Plex Mono', monospace">
+        <div><dt>Regie</dt><dd>Meike Schaapveld</dd></div>
+        <div><dt>Productie</dt><dd>[NAAM]</dd></div>
+        <div><dt>Camera</dt><dd>[NAAM]</dd></div>
+        <div><dt>Geluid</dt><dd>[NAAM]</dd></div>
+        <div><dt>Montage</dt><dd>[NAAM]</dd></div>
+        <div><dt>Muziek</dt><dd>[NAAM]</dd></div>
+      </dl>
     </section>
 
     <section style="border-top: 1px solid #3a3f3f; margin-top: 96px; padding: 56px 0 0; display: flex; flex-direction: column; gap: 22px">
@@ -81,7 +112,7 @@
       <div style="display: flex; flex-wrap: wrap; gap: 24px">
         <a href="aap-tot-aap.html" style="flex: 1 1 260px; display: flex; gap: 18px; align-items: center; text-decoration: none; color: #ecece8; border: 1px solid #2a2e2e; padding: 16px">
           <img src="img/aap-tot-aap-startframe.jpg" alt="" style="width: 120px; aspect-ratio: 16 / 9; object-fit: cover; display: block">
-          <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #8f9bff">2023</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Aap tot Aap</span></span>
+          <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #8f9bff">2025</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">Aap tot Aap</span></span>
         </a>        <a href="my-body-doesnt-like-you.html" style="flex: 1 1 260px; display: flex; gap: 18px; align-items: center; text-decoration: none; color: #ecece8; border: 1px dashed #8f9bff; padding: 16px">
           <img src="img/my-body-doesnt-like-you.jpg" alt="" style="width: 120px; aspect-ratio: 16 / 9; object-fit: cover; display: block">
           <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #8f9bff">2026 · in ontwikkeling</span><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">My Body Doesn’t Like You</span></span>

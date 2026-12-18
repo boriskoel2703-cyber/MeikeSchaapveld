@@ -22,6 +22,17 @@
 .lang-na{margin-left:20px}
 @media (max-width:700px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
 </style>
+<style>
+.film-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px 80px;align-items:start}
+.poster{margin:0;display:flex;flex-direction:column;gap:10px}
+.poster-vak{aspect-ratio:2/3;box-sizing:border-box;border:1px solid #2a2e2e;background-color:#1b1f1f;background-image:linear-gradient(#242929 1px,transparent 1px),linear-gradient(90deg,#242929 1px,transparent 1px);background-size:32px 32px;display:flex;align-items:flex-end;padding:14px;font-size:12px;color:#9a9e9c}
+.crew{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:0 40px}
+.crew div{border-bottom:1px solid #2a2e2e;padding:14px 0}
+.crew dt{font-size:12px;letter-spacing:.06em;color:#9a9e9c}
+.crew dd{margin:6px 0 0;font-size:14px;line-height:1.5}
+@media (max-width:700px){div[style*="min-width: 600px"]{min-width:0 !important} div[style*="80px repeat(2"]{grid-template-columns:64px minmax(0,1fr) !important;row-gap:4px !important} div[style*="80px repeat(2"] > div:last-child{grid-column:2}}
+@media (max-width:800px){.film-top{grid-template-columns:minmax(0,1fr)}.poster{max-width:320px}.crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}}
+</style>
 </head>
 <body>
 <div style="position: relative; background: #111313; color: #ecece8; font-family: 'Schibsted Grotesk', system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
@@ -50,7 +61,7 @@
     <div aria-hidden="true" class="ui" style=" transition: opacity 0.4s; pointer-events: none; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(17,19,19,0) 55%, rgba(17,19,19,0.6) 82%, #111313 100%), linear-gradient(90deg, rgba(11,12,12,0.55) 0%, rgba(11,12,12,0) 40%)"></div>
     <div class="ui" style=" transition: opacity 0.4s; position: absolute; right: 24px; bottom: 24px; z-index: 1; font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #c9ccc9">Trailer · 1:13</div>
     <div class="ui" style=" transition: opacity 0.4s; position: relative; z-index: 1; max-width: 1320px; width: 100%; margin: 0 auto; padding: 0 24px 56px; display: flex; flex-direction: column; gap: 16px">
-      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.24em; color: #9a9e9c">DOCUMENTARY · 2023</div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.24em; color: #9a9e9c">DOCUMENTARY · 2025</div>
       <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(52px, 8vw, 116px); line-height: 0.95">Aap tot<br>Aap</h1>
       <div style="width: 80px; height: 2px; background: #8f9bff"></div>
       <div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #c9ccc9">a film by Meike Schaapveld</div>
@@ -59,21 +70,51 @@
 
   <div style="max-width: 1320px; margin: 0 auto; padding: 96px clamp(24px, 9%, 140px) 0">
 
-    <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px 80px; align-items: start">
+    <section class="film-top">
+      <!-- POSTER: vervang het vak door <img src="img/..." alt="Poster Aap tot Aap" style="width: 100%; display: block"> -->
+      <figure class="poster">
+        <div class="poster-vak" style="font-family: 'IBM Plex Mono', monospace">[POSTER]</div>
+        <figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #9a9e9c">Poster · Aap tot Aap</figcaption>
+      </figure>
       <div style="min-width: 0; display: flex; flex-direction: column; gap: 22px">
         <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #9a9e9c">ABOUT THE FILM</div>
-        <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.25">[Opening line of the synopsis that captures the heart of the film.]</p>
-      </div>
-      <div style="min-width: 0; display: flex; flex-direction: column; gap: 22px; padding-top: 34px">
-        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9">[First paragraph about the film: subject and approach.]</p>
-        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9">[Second paragraph: why the film was made, at HKU.]</p>
+        <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.25">How do you lead when everyone can read your feelings on your face?</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">Meike wants to come across as a strong leader, so she tries to keep her emotions in check. With cognitive psychologist Mariska Kret she looks for the origins of emotion and leadership, a search that leads her to chimpanzees.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7; color: #c9ccc9; max-width: 62ch">The film takes the form of a letter to primatologist Frans de Waal, and asks whether vulnerability might be a strength after all. Meike made <i>Aap tot Aap</i> at HKU University of the Arts Utrecht.</p>
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 32px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; border-top: 1px solid #2a2e2e; padding-top: 16px; margin-top: 6px">
           <div><span style="color: #9a9e9c">DIRECTOR</span><br>Meike Schaapveld</div>
-          <div><span style="color: #9a9e9c">CAMERA</span><br>Thomas Zeman</div>
-          <div><span style="color: #9a9e9c">EDITING</span><br>Meike Schaapveld</div>
-          <div><span style="color: #9a9e9c">RUNNING TIME</span><br>[LENGTH] min</div>
+          <div><span style="color: #9a9e9c">RUNNING TIME</span><br>21 min</div>
+          <div><span style="color: #9a9e9c">YEAR</span><br>2025</div>
+          <div><span style="color: #9a9e9c">PRODUCTION</span><br>HKU</div>
         </div>
       </div>
+    </section>
+
+    <section style="border-top: 1px solid #3a3f3f; margin-top: 96px; padding: 56px 0 0; display: flex; flex-direction: column; gap: 22px">
+      <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Crew</h2>
+      <dl class="crew" style="font-family: 'IBM Plex Mono', monospace">
+        <div><dt>Director</dt><dd>Meike Schaapveld</dd></div>
+        <div><dt>With</dt><dd>Mariska Kret</dd></div>
+        <div><dt>Producers</dt><dd>Charlotte Vermeulen, Inez Eltink</dd></div>
+        <div><dt>Assistant director</dt><dd>Inez Eltink</dd></div>
+        <div><dt>Research</dt><dd>Meike Schaapveld</dd></div>
+        <div><dt>Director of photography</dt><dd>Thomas Zeman</dd></div>
+        <div><dt>Second camera</dt><dd>Sil Weel</dd></div>
+        <div><dt>Assistant camera</dt><dd>Roxanne Veen</dd></div>
+        <div><dt>Gaffers</dt><dd>Max Merkus, Luc Roes</dd></div>
+        <div><dt>Editor</dt><dd>Meike Schaapveld</dd></div>
+        <div><dt>Composer</dt><dd>Floris Heemskerk</dd></div>
+        <div><dt>Music recording</dt><dd>Jens Loeven</dd></div>
+        <div><dt>Percussion</dt><dd>Francesco Rubin</dd></div>
+        <div><dt>Production sound</dt><dd>Armani van Engelen, David Warringa</dd></div>
+        <div><dt>Sound design</dt><dd>Armani van Engelen</dd></div>
+        <div><dt>Sound editing</dt><dd>Thom Verbree</dd></div>
+        <div><dt>Foley artist</dt><dd>Cyril Jansen</dd></div>
+        <div><dt>Visual effects</dt><dd>Jelle Koster</dd></div>
+        <div><dt>Art</dt><dd>Floor van der Krol</dd></div>
+        <div><dt>Graphic design</dt><dd>Beni Muteba</dd></div>
+        <div><dt>Coach</dt><dd>Esther Pardijs</dd></div>
+      </dl>
     </section>
 
     <section style="border-top: 1px solid #3a3f3f; margin-top: 96px; padding: 56px 0 0; display: flex; flex-direction: column; gap: 22px">
@@ -82,6 +123,8 @@
         <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2026</div><div>Wildlife Film Festival Rotterdam</div><div style="color: #8f9bff">Nominated for Best Short Film</div></div>
         <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2026</div><div>Wildlife Film Festival Rotterdam</div><div style="color: #8f9bff">Nominated for Newcomer Award</div></div>
         <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2026</div><div>PLONS! Duik in docu</div><div style="color: #ecece8">Official selection</div></div>
+        <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2026</div><div>All Living Things Environmental Film Festival, India</div><div style="color: #ecece8">Official selection</div></div>
+        <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>2025</div><div>Netherlands Film Festival</div><div style="color: #8f9bff">Nominated for KNF Award · student competition</div></div>
         <div style="display: grid; grid-template-columns: 80px repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0; border-bottom: 1px solid #2a2e2e"><div>[YEAR]</div><div>Filmhuis Bussum</div><div style="color: #ecece8">Premiere</div></div>
       </div></div>
     </section>
