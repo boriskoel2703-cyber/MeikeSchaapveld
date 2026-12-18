@@ -32,6 +32,13 @@
 .lang-na{margin-left:20px}
 @media (max-width:960px){header > div > div:first-child{display:contents} header > div > div:first-child > a{position:absolute;left:16px;top:10px} header .lang{position:absolute;right:14px;top:8px} header > div > div:first-child .lang a{font-size:11px !important} header > div > div:first-child .lang a::before{content:none}}
 </style>
+<style>
+.ct-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px 64px;align-items:center}
+.ct-top h1{font-size:clamp(52px,6.4vw,92px) !important}
+.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px}
+@media (max-width:900px){.ct-top{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.ct-grid{grid-template-columns:minmax(0,1fr);gap:44px}}
+</style>
 </head>
 <body>
 <div style="position: relative; background: #111313; color: #ecece8; font-family: 'Schibsted Grotesk', system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
@@ -55,7 +62,7 @@
 
   <main style="max-width: 1320px; margin: 0 auto; padding: clamp(56px, 8vw, 112px) clamp(24px, 9%, 140px) 0">
 
-    <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 56px 80px; align-items: center">
+    <section class="ct-top">
       <div style="min-width: 0; display: flex; flex-direction: column; gap: 22px">
         <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(52px, 8vw, 116px); line-height: 0.95">Contact</h1>
         <div style="width: 80px; height: 2px; background: #8f9bff"></div>
@@ -72,11 +79,27 @@
 
     <section style="margin-top: 112px; border-top: 1px solid #3a3f3f; padding: 56px 0 0; display: flex; flex-direction: column; gap: 10px">
       <h2 style="margin: 0 0 12px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 40px">Waarvoor kun je mailen?</h2>
-      <div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 6px 40px; padding: 20px 0; border-bottom: 1px solid #2a2e2e"><div style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.2">Vertoningen</div><div style="font-size: 16px; line-height: 1.6; color: #c9ccc9">Een film op je festival, in je filmhuis, op school of op het werk.</div></div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 6px 40px; padding: 20px 0; border-bottom: 1px solid #2a2e2e"><div style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.2">Samenwerken</div><div style="font-size: 16px; line-height: 1.6; color: #c9ccc9">Een idee voor een documentaire, of een project tussen wetenschap en film.</div></div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 6px 40px; padding: 20px 0; border-bottom: 1px solid #2a2e2e"><div style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.2">Lezingen en gesprekken</div><div style="font-size: 16px; line-height: 1.6; color: #c9ccc9">Over emoties bij mens en dier, en over wetenschap vertellen met film.</div></div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 6px 40px; padding: 20px 0; border-bottom: 1px solid #2a2e2e"><div style="font-family: 'Cormorant Garamond', serif; font-size: 26px; line-height: 1.2">Pers</div><div style="font-size: 16px; line-height: 1.6; color: #c9ccc9">Interviews, foto’s en stills.</div></div>
+      <div class="ct-grid">
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <img src="img/meike-vertoning-klein.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Vertoningen</div>
+          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">Een film op je festival, in je filmhuis, op school of op het werk.</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <img src="img/still-gravure-apen.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Samenwerken</div>
+          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">Een idee voor een documentaire, of een project tussen wetenschap en film.</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <img src="img/still-lezing.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Lezingen en gesprekken</div>
+          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">Over emoties bij mens en dier, en over wetenschap vertellen met film.</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <img src="img/still-meike-portret.jpg" alt="" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.2; margin-top: 4px">Pers</div>
+          <div style="font-size: 16px; line-height: 1.6; color: #c9ccc9; max-width: 48ch">Interviews, foto’s en stills.</div>
+        </div>
       </div>
     </section>
   </main>
